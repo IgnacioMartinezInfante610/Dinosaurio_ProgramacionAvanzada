@@ -20,7 +20,7 @@ public class obstaculo : MonoBehaviour
         // Incrementa el tiempo vivo
         tiempovivo += Time.deltaTime;
 
-        // Si ha superado el tiempo máximo de vida, desactiva el objeto
+        // Si ha superado el tiempo máximo de vida, desactiva el objet
         if (tiempovivo > tiempovidamaximo)
         {
             gameObject.SetActive(false);
